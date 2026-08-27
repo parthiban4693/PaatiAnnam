@@ -1,13 +1,3 @@
-// document.getElementById("bookingForm").addEventListener("submit", function(event) {
-//     event.preventDefault(); // Form submit aagama stop pannum
-
-//     // document.getElementById("message").innerHTML = " Your table is booked successfully!";
-//     alert("your table is booked sucessfully");
-//     document.getElementById("message").style.color = "green";
-
-//     // Optional: form clear aagum
-//     this.reset();
-// });
 
 document.getElementById("bookingForm").addEventListener("submit", function(event) {
     event.preventDefault();
